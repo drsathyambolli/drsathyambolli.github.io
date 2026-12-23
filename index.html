@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr Sathyam Bolli</title>
+<meta name="claude:search" content="An academic homepage for a Sanskrit scholar, with a biography, research interests, education, publications, projects, experience and contact details. It opens with a large illustration of a palm-leaf manuscript carrying a Sanskrit verse in Devanagari. Similar to a faculty or researcher profile page or an academic CV website.">
+<meta name="description" content="Dr Sathyam Bolli: Sanskrit scholar working on Sanskrit poetics, Telugu–Sanskrit translation, digital editions and Sanskrit computational linguistics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit:ital@0;1&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#16110b);
+--ink:light-dark(#1d1610,#f3ead9);
+--soft:light-dark(#5c5046,#c2b49d);
+--line:light-dark(#eadfcc,#3a2f22);
+--hero:light-dark(#f2b01e,#3b2a10);
+--heroink:light-dark(#1d1610,#f6e6c4);
+--acc:light-dark(#c8341b,#ff7a59);
+--leaf:light-dark(#fbebc0,#e9cf92);
+--leafd:light-dark(#e6c47a,#c9a35c);
+--leafink:#3a220c;
+--band:light-dark(#fbf3e2,#1e170f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,"Noto Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc);text-underline-offset:3px}
+h1,h2,h3{font-family:"Tiro Devanagari Sanskrit","Noto Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;padding:12px max(5vw,16px);overflow-x:auto;white-space:nowrap}
+nav b{font-family:"Tiro Devanagari Sanskrit",serif;font-weight:400;font-size:20px;margin-inline-end:auto}
+nav a,nav b{flex:none}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:10px 2px}
+nav a:hover,nav a:focus-visible{color:var(--acc)}
+.hero{background:var(--hero);color:var(--heroink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.dev{font-family:"Tiro Devanagari Sanskrit",serif;font-size:clamp(22px,3vw,30px);margin:0 0 6px}
+.hero h1{font-size:clamp(38px,6vw,56px)}
+.iast{font-style:italic;margin:6px 0 18px;font-size:18px}
+.role{font-size:19px;font-weight:600;margin:0}
+.role span{display:block;font-weight:400}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--heroink);color:var(--hero);text-decoration:none;font-weight:600;font-size:15px}
+.links a.o{background:transparent;color:var(--heroink);border:2px solid var(--heroink)}
+svg.leafart{width:100%;height:auto;display:block}
+.grid2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+h2{font-size:clamp(30px,4vw,42px);margin-bottom:18px}
+.bio p{margin:0 0 14px;max-width:68ch}
+.side h3,.card h3{font-family:Mukta,sans-serif;font-weight:700;font-size:18px;margin:0 0 10px}
+ul.int{list-style:none;padding:0;margin:0 0 26px;display:flex;flex-wrap:wrap;gap:8px}
+ul.int li{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:15px}
+ol.edu{list-style:none;padding:0;margin:0}
+ol.edu li{padding:10px 0;border-top:1px solid var(--line)}
+ol.edu b{display:block}
+ol.edu small{color:var(--soft);font-size:14px}
+.alt{background:var(--band)}
+.pub{display:grid;gap:0}
+.pub article{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.pub .yr{font-family:"Tiro Devanagari Sanskrit",serif;font-size:28px;color:var(--acc);line-height:1}
+.pub h3{font-family:Mukta,sans-serif;font-weight:700;font-size:18px;margin:0 0 4px;line-height:1.35}
+.pub p{margin:0;color:var(--soft)}
+.tag{display:inline-block;font-size:13px;font-weight:600;border:1px solid var(--line);border-radius:6px;padding:0 8px;margin-top:6px;color:var(--ink)}
+.note{font-size:14px;color:var(--soft);margin-top:10px}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.card{border-top:4px solid var(--hero);padding-top:16px}
+.card p{margin:0 0 10px}
+.big{display:flex;flex-wrap:wrap;gap:28px;margin:6px 0 12px}
+.big div{font-size:15px;color:var(--soft)}
+.big b{display:block;font-family:"Tiro Devanagari Sanskrit",serif;font-weight:400;font-size:40px;line-height:1;color:var(--ink)}
+.tl{list-style:none;padding:0;margin:0}
+.tl li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.tl .when{color:var(--soft);font-size:15px}
+.tl b{display:block;font-size:18px}
+.tl p{margin:4px 0 0}
+.contact{background:var(--ink);color:var(--bg)}
+.contact a{color:var(--hero)}
+.contact .grid2 p{margin:0 0 8px}
+.contact h2{color:var(--bg)}
+footer{font-size:14px;color:var(--soft);text-align:center;padding:20px 16px}
+@media(max-width:760px){.hero .wrap,.grid2{grid-template-columns:minmax(0,1fr)}.tl li,.pub article{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap">
+<b>सत्यम् बोल्लि</b>
+<a href="#about">About</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header class="hero band" id="top"><div class="wrap">
+<div>
+<p class="dev">डॉ. सत्यम् बोल्लि · సత్యం బొల్లి</p>
+<h1>Dr Sathyam Bolli</h1>
+<p class="iast">Satyam Bolli</p>
+<p class="role">Ph.D. in Sanskrit, Osmania University
+<span>PG Diploma (online), Sanskrit Computational Linguistics, Central Sanskrit University</span></p>
+<div class="links">
+<a href="#publications">Publications</a>
+<a class="o" href="https://github.com/drsathyambolli/prabhavati-pradyumnam">Digital edition on GitHub</a>
+<a class="o" href="#contact">Contact</a>
+</div>
+</div>
+<svg class="leafart" viewBox="0 0 640 420" role="img" aria-label="Palm-leaf manuscript bearing the opening verse of Prabhāvatīpradyumnam">
+<defs>
+<linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--leaf)"/><stop offset="1" stop-color="var(--leafd)"/></linearGradient>
+<linearGradient id="lg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--leafd)"/><stop offset="1" stop-color="var(--leaf)"/></linearGradient>
+</defs>
+<ellipse cx="330" cy="392" rx="290" ry="18" fill="#000" opacity=".14"/>
+<g transform="rotate(-6 320 200)" opacity=".55"><rect x="30" y="60" width="580" height="120" rx="60" fill="url(#lg2)"/></g>
+<g transform="rotate(4 320 220)" opacity=".75"><rect x="26" y="210" width="588" height="122" rx="61" fill="url(#lg2)"/></g>
+<g transform="rotate(-1.5 320 230)">
+<rect x="18" y="118" width="604" height="190" rx="95" fill="url(#lg)" stroke="#7a4a14" stroke-opacity=".35" stroke-width="2"/>
+<rect x="18" y="118" width="604" height="10" rx="5" fill="#fff" opacity=".25"/>
+<path d="M60 150H580M50 196H590M50 242H590M60 288H580" stroke="var(--leafink)" stroke-opacity=".12" stroke-width="1"/>
+<circle cx="150" cy="213" r="9" fill="var(--hero)" stroke="var(--leafink)" stroke-opacity=".4"/>
+<circle cx="490" cy="213" r="9" fill="var(--hero)" stroke="var(--leafink)" stroke-opacity=".4"/>
+<path d="M150 213C120 330 70 360 30 400" stroke="#8a1f12" stroke-width="3" fill="none"/>
+<g font-family="Tiro Devanagari Sanskrit, serif" fill="var(--leafink)" text-anchor="middle" font-size="21">
+<text x="320" y="170">श्रीगौरीगिरिशौ कृशौ विरहतः प्रागेव पाणिग्रहात्</text>
+<text x="320" y="204">पञ्चास्त्रेण कृता मिथः कथयितुं नानाविधा यातनाः।</text>
+<text x="320" y="238">एकं देहमिवाश्रितौ प्रणयिनौ देहद्वयैकीकृते-</text>
+<text x="320" y="272">र्दद्याताममराभिधाय सततं श्रेयांसि पत्ये कृतेः ॥ १ ॥</text>
+</g>
+</g>
+<text x="620" y="412" text-anchor="end" font-size="13" fill="var(--heroink)" font-family="Mukta, sans-serif">Prabhāvatīpradyumnam 1.1</text>
+</svg>
+</div></header>
+
+<section class="band" id="about"><div class="wrap grid2">
+<div class="bio">
+<h2>Biography</h2>
+<p>Dr Sathyam Bolli is a Sanskrit scholar from Telangana whose work joins classical Indian poetics with translation studies and the digital humanities. He received his Ph.D. in Sanskrit from Osmania University, Hyderabad, in 2026, under the supervision of Dr. S. Ramadevi.</p>
+<p>His doctoral thesis, <i>Prabhāvatīpradyumnam of Gunderao Harkare: A Study</i>, examines Vācaspati Gunderao Harkare's (1887–1979) Sanskrit translation of Piṅgaḷi Sūrana's sixteenth-century Telugu poem <i>Prabhāvatīpradyumnamu</i>. It asks what happens to <i>rasa</i>, <i>alaṅkāra</i>, <i>dhvani</i> and metre when a poem moves between two literary languages that share one theory of poetry. Alongside the thesis he prepared an open digital edition of the Sanskrit text with a full critical apparatus.</p>
+<p>He is now taking the online PG Diploma in Sanskrit Computational Linguistics offered by Central Sanskrit University, studying Pāṇinian analysis, natural language processing, Python and machine learning. His aim is to bring <i>śāstric</i> learning and computational methods together in annotated corpora, digital editions and tools for Sanskrit and Telugu.</p>
+<p>He welcomes collaboration on Sanskrit poetics, Telugu–Sanskrit literary relations and Sanskrit language technology, and is open to teaching, research and postdoctoral positions.</p>
+</div>
+<aside class="side">
+<h3>Interests</h3>
+<ul class="int">
+<li>Alaṅkāraśāstra and kāvya</li><li>Chandaḥśāstra (prosody)</li><li>Telugu–Sanskrit translation</li><li>Textual criticism</li><li>Digital critical editions</li><li>Sanskrit computational linguistics</li><li>Pāṇinian grammar</li><li>Natural language processing</li>
+</ul>
+<h3>Education</h3>
+<ol class="edu">
+<li><b>PG Diploma, Sanskrit Computational Linguistics</b><small>Central Sanskrit University · online programme · 2026–27, in progress</small></li>
+<li><b>Ph.D. in Sanskrit</b><small>Osmania University · awarded 2026</small></li>
+<li><b>M.A. in Sanskrit</b><small>Osmania University · 2013 · First Division with Distinction</small></li>
+<li><b>B.A. (Languages), Sanskrit</b><small>Kakatiya University · 2011 · First Division with Distinction</small></li>
+</ol>
+</aside>
+</div></section>
+
+<section class="band alt" id="publications"><div class="wrap">
+<h2>Publications</h2>
+<div class="pub">
+<article><div class="yr">2026</div><div><h3>Prabhāvatīpradyumnam of Gunderao Harkare: A Study</h3><p>Ph.D. thesis, Department of Sanskrit, Osmania University, Hyderabad.</p><span class="tag">Thesis</span></div></article>
+<article><div class="yr">2026</div><div><h3>Prabhāvatīpradyumnam: a digital edition with critical apparatus</h3><p>Sanskrit translation by Vācaspati Gunderao Harkare of Piṅgaḷi Sūrana's <i>Prabhāvatīpradyumnamu</i>. Open edition in PDF, Word and Markdown. <a href="https://github.com/drsathyambolli/prabhavati-pradyumnam">GitHub</a></p><span class="tag">Digital edition</span></div></article>
+<article><div class="yr">—</div><div><h3>Peer-reviewed article on Sanskrit poetics (1)</h3><p>Title, journal, volume and year to be added.</p><span class="tag">Journal article</span></div></article>
+<article><div class="yr">—</div><div><h3>Peer-reviewed article on Sanskrit poetics (2)</h3><p>Title, journal, volume and year to be added.</p><span class="tag">Journal article</span></div></article>
+</div>
+<p class="note">The two article entries are placeholders for details still to be filled in.</p>
+</div></section>
+
+<section class="band" id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="proj">
+<div class="card">
+<h3>Digital edition of the Prabhāvatīpradyumnam</h3>
+<div class="big"><div><b>1,008</b>Sanskrit units</div><div><b>5</b>cantos</div><div><b>212</b>pages</div></div>
+<p>A complete text of Harkare's Sanskrit <i>mahākāvya</i>, corrected from the 2005 Hyderabad edition, with an editorial introduction and a canto-by-canto critical apparatus.</p>
+<p><a href="https://github.com/drsathyambolli/prabhavati-pradyumnam">View the edition</a></p>
+</div>
+<div class="card">
+<h3>Kāvyaśāstra in the Prabhāvatīpradyumna: a computational and aesthetic study</h3>
+<div class="big"><div><b>792</b>Telugu units</div><div><b>607</b>verses in named metres</div></div>
+<p>Proposed postdoctoral project: a verse-aligned, annotated Telugu–Sanskrit parallel corpus, with metrical, figurative and <i>rasa</i>-level analysis of both poems, and open data for other Telugu–Sanskrit translations.</p>
+<p><a href="https://github.com/drsathyambolli/prabhavati-pradyumnam/tree/main/proposal">Read the proposal</a></p>
+</div>
+</div>
+</div></section>
+
+<section class="band alt" id="experience"><div class="wrap">
+<h2>Experience</h2>
+<ol class="tl">
+<li><div class="when">2018 – 2026</div><div><b>Doctoral researcher</b><p>Department of Sanskrit, Osmania University, Hyderabad. Research on Sanskrit poetics and Telugu–Sanskrit translation; prepared the digital edition.</p></div></li>
+</ol>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap grid2">
+<div>
+<h2>Contact</h2>
+<p>Email: <a href="mailto:drsathyambolli@gmail.com">drsathyambolli@gmail.com</a></p>
+<p>GitHub: <a href="https://github.com/drsathyambolli">github.com/drsathyambolli</a></p>
+<p>Karimnagar, Telangana, India</p>
+</div>
+<div>
+<p><b>Languages</b></p>
+<p>Sanskrit · Telugu · Hindi · English</p>
+</div>
+</div></section>
+<footer>© 2026 Sathyam Bolli</footer>
+</body>
+</html>
