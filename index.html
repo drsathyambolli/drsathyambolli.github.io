@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bolli Sathyam</title>
-<meta name="claude:search" content="An academic homepage for a Sanskrit scholar, with a portrait photo, biography, interests, two software demos with screenshots, publications, education, experience and contact details. It opens on a deep maroon header with a round portrait and a palm-leaf strip carrying a Sanskrit verse. Similar to a faculty or researcher profile page or an academic CV website.">
+<meta name="claude:search" content="An academic homepage for a Sanskrit scholar, with a portrait photo, biography, interests, two software demos with screenshots, publications, education, experience and contact details. It opens on a peacock blue-green header with an arched portrait and a Sanskrit verse laid out as marigold and mint blocks showing its metre. Similar to a faculty or researcher profile page or an academic CV website.">
 <meta name="description" content="Bolli Sathyam: Sanskrit scholar working on Sanskrit poetics, Telugu–Sanskrit translation, digital editions and Sanskrit computational linguistics.">
-<meta name="theme-color" content="#4a1024">
+<meta name="theme-color" content="#00565e">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Bolli Sathyam">
 <meta property="og:description" content="Bolli Sathyam: Sanskrit scholar working on Sanskrit poetics, Telugu–Sanskrit translation, digital editions and Sanskrit computational linguistics.">
@@ -28,90 +28,103 @@
 @font-face{font-family:'Alegreya Sans';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/alegreya-sans-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B0, U+2B2, U+2B7-2B9, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+2E1-2E3, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113, U+A78B-A78C}
 @font-face{font-family:'Alegreya Sans';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/alegreya-sans-latin-700-normal.woff2) format('woff2');unicode-range: U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+327, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215}
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#170b10);--ink:light-dark(#24121a,#f4e9ec);--soft:light-dark(#6a5560,#c3aeb6);
---line:light-dark(#e6dade,#43303a);--band:light-dark(#f8f2f4,#200f17);--link:light-dark(#8f1d43,#ff9db8);
---maroon:#4a1024;--maroon2:#651a35;--gold:#f3b32b;--onm:#fdf3e6;--leaf:#f0d596;--leafd:#d9b060;--leafink:#35200c}
+--bg:light-dark(#ffffff,#071c20);--ink:light-dark(#0b2a2f,#e6f4f2);--soft:light-dark(#4a666a,#a3c0bf);
+--line:light-dark(#cfe3e0,#1f444a);--band:light-dark(#e9f6f3,#0b272c);--link:light-dark(#00717a,#5fd6cf);
+--pea:#00565e;--deep:#003b42;--gold:#ffb81c;--mint:#a9e5d8;--onp:#f2fffc}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.55 'Alegreya Sans','Tiro Sanskrit','Tiro Telugu',system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p,ol,ul{margin:0;padding:0}
+h1,h2,h3,p,ol,ul,figure{margin:0;padding:0}
 ol,ul{list-style:none}
 h1,h2,h3{font-family:'Tiro Sanskrit','Tiro Telugu',Georgia,serif;font-weight:400;line-height:1.15;text-wrap:balance}
-h2{font-size:clamp(32px,4vw,44px);margin-bottom:28px}
-h3{font-size:24px}
+h2{font-size:clamp(36px,5vw,56px);margin-bottom:28px}
+h3{font-size:25px}
 a{color:var(--link);text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
 img{display:block;max-width:100%;height:auto}
 .wrap{max-width:1160px;margin-inline:auto;padding-inline:20px}
-section{padding-block:clamp(48px,7vw,88px)}
-nav{position:sticky;top:0;z-index:5;background:var(--maroon)}
+section{padding-block:clamp(52px,7.5vw,100px)}
+nav{position:sticky;top:0;z-index:5;background:var(--deep)}
 nav .wrap{display:flex;align-items:center;gap:26px;min-height:56px}
 nav b{font:400 21px/1 'Tiro Sanskrit',serif;color:var(--gold);margin-inline-end:auto}
-nav a{color:var(--onm);text-decoration:none;font-size:17px;padding:14px 0}
+nav a{color:var(--onp);text-decoration:none;font-size:17px;padding:14px 0}
 nav a:hover{color:var(--gold)}
-.hero{background:var(--maroon);color:var(--onm);padding-bottom:104px}
-.hero section{padding-block:clamp(28px,5vw,60px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,6vw,88px);align-items:center}
-.names{font:400 clamp(21px,2.6vw,28px)/1.5 'Tiro Sanskrit','Tiro Telugu',serif;color:var(--gold);display:flex;flex-wrap:wrap;gap:0 22px}
-h1{font-size:clamp(46px,7.4vw,88px);line-height:1.02;margin:4px 0 20px}
+.hero{background:var(--pea);color:var(--onp)}
+.hero section{padding-block:clamp(26px,4.5vw,60px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,6vw,90px);align-items:center}
+.names{font:400 clamp(22px,2.7vw,31px)/1.5 'Tiro Sanskrit','Tiro Telugu',serif;color:var(--gold);display:flex;flex-wrap:wrap;gap:0 22px}
+h1{font-size:clamp(50px,8.6vw,108px);line-height:.98;margin:6px 0 24px}
 .role{font-size:21px;font-weight:700;line-height:1.4}
-.role span{display:block;font-weight:400;max-width:34em}
+.role span{display:block;font-weight:400;max-width:27em}
 .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;background:var(--gold);color:#2c0a16;text-decoration:none;font-weight:700}
-.btn:hover{background:#ffc955}
-.hero .o{background:none;color:var(--onm);box-shadow:inset 0 0 0 2px #fdf3e680}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--gold);color:#1f1500;text-decoration:none;font:700 19px/1 'Alegreya Sans',sans-serif;cursor:pointer}
+.btn:hover{background:#ffcb55}
+.hero .o{background:none;color:var(--onp);box-shadow:inset 0 0 0 2px #a9e5d8a0}
 .hero .o:hover{box-shadow:inset 0 0 0 2px var(--gold);color:var(--gold)}
-.portrait{width:clamp(210px,30vw,360px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:5px solid var(--gold);outline:1px solid #f3b32b66;outline-offset:10px}
-.leaf{position:relative;margin-top:-68px}
-.leaf figure{margin:0;position:relative;color:var(--leafink);background:repeating-linear-gradient(178.6deg,#7a4a1400 0 13px,#7a4a141c 13px 14px),linear-gradient(var(--leaf),var(--leafd));border-radius:14px/50%;padding:24px clamp(56px,12vw,150px);text-align:center;box-shadow:0 10px 22px -10px #24040f8c}
-.leaf figure::before,.leaf figure::after{content:"";position:absolute;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--maroon);box-shadow:0 0 0 3px #35200c40}
-.leaf figure::before{left:clamp(22px,6vw,76px)}.leaf figure::after{right:clamp(22px,6vw,76px)}
-.leaf p{font:400 clamp(15px,1.75vw,22px)/1.65 'Tiro Sanskrit',serif}
-.leaf p{display:grid;grid-template-columns:auto auto;justify-content:center;gap:2px 34px;text-align:start;white-space:nowrap}
-.leaf figcaption{font-size:15px;margin-top:4px}
+.arch{position:relative;width:clamp(150px,18vw,208px);padding:7px;background:var(--gold);border-radius:999px 999px 22px 22px}
+.arch img{width:100%;border-radius:999px 999px 16px 16px}
+.board{background:var(--deep);color:var(--onp);padding-block:clamp(28px,4vw,48px)}
+.pada{display:flex;gap:4px;margin-bottom:4px}
+.half{display:flex;gap:4px}.half:first-child{flex:18}.half:last-child{flex:12}
+.pada i{font:400 clamp(15px,1.9vw,24px)/1 'Tiro Sanskrit',serif;display:grid;place-items:center;height:clamp(40px,4.4vw,54px);flex:1 1 0;border-radius:5px;background:var(--mint);color:#063b3c;transition:background .12s,transform .12s}
+.pada .g{flex:2 1 4px;background:var(--gold);color:#2b1c00}
+.pada i.on{background:#fff;transform:translateY(-4px)}
+.key{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin-top:20px}
+.key p{flex:1 1 22em;font-size:18px}
+.key button{background:none;color:var(--onp);box-shadow:inset 0 0 0 2px var(--gold)}
+.key button:hover{background:var(--gold);color:#1f1500}
+.key span::before{content:"";display:inline-block;height:14px;width:14px;border-radius:3px;background:var(--mint);margin-inline-end:7px;vertical-align:-1px}
+.key .gk::before{width:28px;background:var(--gold)}
 .about{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(32px,6vw,80px)}
 .bio p{margin-bottom:16px;max-width:66ch}
-.about h3{margin:10px 0 12px}
+.bio h2+p{font-size:24px;line-height:1.45}
+.about aside{background:var(--band);border-radius:22px;padding:28px 28px 20px;align-self:start}
+.about h3{margin-bottom:12px}
 .int li{padding:9px 0;border-top:1px solid var(--line)}
 .band{background:var(--band)}
-.demos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,52px)}
-.shot{display:block;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:20px;background:#fff}
-.shot img{width:100%}
-.demo h3{font-size:28px}
-.demo h3 span{color:var(--link);font-size:.86em;white-space:nowrap}
-.status{font-weight:700;color:var(--link);margin:4px 0 8px}
-.acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:16px}
+.demos{display:grid;gap:clamp(44px,6vw,80px)}
+.demo{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:6px clamp(28px,4.5vw,64px);align-items:center}
+.demo:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
+.demo:nth-child(even) .shot{order:2}
+.shot{display:block;border-radius:22px;padding:clamp(14px,2.4vw,30px) clamp(14px,2.4vw,30px) 0;overflow:hidden;background:var(--pea)}
+.demo:nth-child(even) .shot{background:var(--gold)}
+.shot img{width:100%;border-radius:10px 10px 0 0}
+.demo h3{font-size:clamp(32px,3.6vw,42px)}
+.demo h3 span{display:block;color:var(--link);font-size:.68em;margin-top:6px}
+.status{display:inline-block;font-weight:700;background:var(--gold);color:#2b1c00;border-radius:4px;padding:2px 10px;margin:14px 0}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:20px}
 .acts a:not(.btn){padding:10px 0}
-.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,52px);margin-top:clamp(36px,5vw,60px);padding-top:clamp(28px,4vw,44px);border-top:1px solid var(--line)}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,64px);margin-top:clamp(48px,6vw,80px);padding-top:clamp(28px,4vw,44px);border-top:1px solid var(--line)}
 .more dl{display:flex;flex-wrap:wrap;gap:4px 26px;margin:12px 0}
 .more dl div{display:flex;gap:7px;align-items:baseline}
-.more dt{order:2;color:var(--soft)}.more dd{margin:0;font:400 25px/1.2 'Tiro Sanskrit',serif;color:var(--link)}
-.pub article,.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 24px;padding:22px 0;border-top:1px solid var(--line)}
-.yr{font:400 27px/1.15 'Tiro Sanskrit',serif;color:var(--link)}
-.pub h3{font-size:23px;line-height:1.35;margin-bottom:6px}
+.more dt{order:2;color:var(--soft)}.more dd{margin:0;font:400 30px/1.2 'Tiro Sanskrit',serif;color:var(--link)}
+.pub article{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 24px;padding:24px 0;border-top:1px solid var(--line)}
+.yr{font:400 34px/1.05 'Tiro Sanskrit',serif;color:var(--link)}
+.pub h3{font-size:24px;line-height:1.35;margin-bottom:6px}
 .pub p{color:var(--soft);max-width:72ch}
 .tag{display:block;font-weight:700;font-size:17px;margin-top:4px}
 .cv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,80px)}
-.edu li{padding:14px 0;border-top:1px solid var(--line)}
+.edu li,.tl li{padding:14px 0;border-top:1px solid var(--line)}
 .edu b,.tl b{display:block;font-size:20px}
-.edu small{font-size:17px;color:var(--soft)}
-.tl li{grid-template-columns:minmax(0,1fr);padding:14px 0}.when{color:var(--soft);font-size:17px}
-.contact{background:var(--maroon);color:var(--onm)}
+.edu small,.when{font-size:17px;color:var(--soft)}
+.contact{background:var(--gold);color:#241800}
 .contact .cv{align-items:end}
-.contact h2{margin-bottom:14px}
-.contact a{color:var(--gold)}
-.mail{font:400 clamp(22px,3.2vw,34px)/1.3 'Tiro Sanskrit',serif;overflow-wrap:anywhere;margin-bottom:12px}
-footer{background:var(--maroon);color:#fdf3e6b8;font-size:16px;padding:18px 0 26px}
-footer .wrap{border-top:1px solid #fdf3e62e;padding-top:18px;max-width:1120px;padding-inline:0}
+.contact h2{margin-bottom:12px}
+.contact a{color:#00474e}.contact :focus-visible{outline-color:#00474e}
+.mail{font:400 clamp(24px,3.7vw,40px)/1.3 'Tiro Sanskrit',serif;overflow-wrap:anywhere;margin-bottom:12px}
+footer{background:var(--deep);color:#d5efeb;font-size:16px;padding:18px 0}
 @media(max-width:800px){
-.about,.demos,.more,.cv{grid-template-columns:minmax(0,1fr)}
-nav b{display:none}nav .wrap{gap:10px;padding-inline:16px;justify-content:space-between;overflow-x:auto}nav a{font-size:clamp(14px,4vw,17px);flex:none}.acts{column-gap:16px}.acts .btn{padding-inline:16px}
-.hero .wrap{grid-template-columns:minmax(0,1fr);gap:26px}.portrait{order:-1}
-.leaf figure{padding-inline:34px}.leaf p{font-size:clamp(12.5px,3.7vw,20px);grid-template-columns:auto;text-align:center}
-.leaf figure::before{left:9px}.leaf figure::after{right:9px}
-.pub article{grid-template-columns:minmax(0,1fr)}
-footer .wrap{margin-inline:20px}}
-@media print{nav,.links{display:none}}
+.about,.more,.cv,.demo,.demo:nth-child(even){grid-template-columns:minmax(0,1fr)}
+.demo:nth-child(even) .shot{order:0}.shot{margin-bottom:16px}
+nav b{display:none}nav .wrap{gap:10px;padding-inline:16px;justify-content:space-between;overflow-x:auto}nav a{font-size:clamp(14px,4vw,17px);flex:none}
+.pub article{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){
+.hero .wrap{grid-template-columns:minmax(0,1fr);gap:20px}.arch{order:-1;width:124px;padding:5px}
+.pada{flex-direction:column;gap:3px;margin-bottom:12px}.half,.half:first-child,.half:last-child{flex:none;gap:3px}.half:last-child{width:66.6%}
+.pada i{height:36px;font-size:clamp(12px,3.9vw,18px)}
+.acts{column-gap:16px}.acts .btn{padding-inline:18px}.about aside{padding:22px 20px 12px}}
+@media(prefers-reduced-motion:reduce){.pada i{transition:none}.pada i.on{transform:none}}
+@media print{nav,.links,.key button{display:none}}
 </style>
 </head>
 <body>
@@ -125,15 +138,20 @@ footer .wrap{margin-inline:20px}}
 <p class="names"><span lang="sa">बोल्लि सत्यम्</span><span lang="te">బొల్లి సత్యం</span></p>
 <h1>Bolli Sathyam</h1>
 <p class="role">Ph.D. in Sanskrit, Osmania University
-<span>PG Diploma (online), Sanskrit Computational Linguistics, Central Sanskrit University</span></p>
+<span>PG Diploma (online), Sanskrit Computational Linguistics, Karnataka Samskrit University, Bengaluru</span></p>
 <div class="links"><a class="btn" href="#projects">See my projects</a><a class="btn o" href="#contact">Contact</a></div>
 </div>
-<img class="portrait" src="img/bolli-sathyam.jpg" width="720" height="720" alt="Portrait of Bolli Sathyam">
+<div class="arch"><img src="img/bolli-sathyam.jpg" width="720" height="892" alt="Portrait of Bolli Sathyam"></div>
 </div></section></header>
 
-<div class="leaf wrap"><figure>
-<p lang="sa"><span>श्रीगौरीगिरिशौ कृशौ विरहतः प्रागेव पाणिग्रहात्</span> <span>पञ्चास्त्रेण कृता मिथः कथयितुं नानाविधा यातनाः।</span> <span>एकं देहमिवाश्रितौ प्रणयिनौ देहद्वयैकीकृते-</span> <span>र्दद्याताममराभिधाय सततं श्रेयांसि पत्ये कृतेः ॥ १ ॥</span></p>
-<figcaption>Opening verse of Harkare's <i>Prabhāvatīpradyumnam</i> (1.1)</figcaption>
+<div class="board"><figure class="wrap">
+<div id="verse" lang="sa" role="img" aria-label="श्रीगौरीगिरिशौ कृशौ विरहतः प्रागेव पाणिग्रहात् पञ्चास्त्रेण कृता मिथः कथयितुं नानाविधा यातनाः। एकं देहमिवाश्रितौ प्रणयिनौ देहद्वयैकीकृतेर्दद्याताममराभिधाय सततं श्रेयांसि पत्ये कृतेः ॥ १ ॥">
+<div class="pada"><div class="half"><i class="g">श्री</i><i class="g">गौ</i><i class="g">री</i><i class="l">गि</i><i class="l">रि</i><i class="g">शौ</i><i class="l">कृ</i><i class="g">शौ</i><i class="l">वि</i><i class="l">र</i><i class="l">ह</i><i class="g">तः</i></div><div class="half"><i class="g">प्रा</i><i class="g">गे</i><i class="l">व</i><i class="g">पा</i><i class="g">णि</i><i class="l">ग्र</i><i class="g">हात्</i></div></div>
+<div class="pada"><div class="half"><i class="g">प</i><i class="g">ञ्चा</i><i class="g">स्त्रे</i><i class="l">ण</i><i class="l">कृ</i><i class="g">ता</i><i class="l">मि</i><i class="g">थः</i><i class="l">क</i><i class="l">थ</i><i class="l">यि</i><i class="g">तुं</i></div><div class="half"><i class="g">ना</i><i class="g">ना</i><i class="l">वि</i><i class="g">धा</i><i class="g">या</i><i class="l">त</i><i class="g">नाः</i></div></div>
+<div class="pada"><div class="half"><i class="g">ए</i><i class="g">कं</i><i class="g">दे</i><i class="l">ह</i><i class="l">मि</i><i class="g">वा</i><i class="l">श्रि</i><i class="g">तौ</i><i class="l">प्र</i><i class="l">ण</i><i class="l">यि</i><i class="g">नौ</i></div><div class="half"><i class="g">दे</i><i class="g">ह</i><i class="l">द्व</i><i class="g">यै</i><i class="g">की</i><i class="l">कृ</i><i class="g">ते</i></div></div>
+<div class="pada"><div class="half"><i class="g">र्द</i><i class="g">द्या</i><i class="g">ता</i><i class="l">म</i><i class="l">म</i><i class="g">रा</i><i class="l">भि</i><i class="g">धा</i><i class="l">य</i><i class="l">स</i><i class="l">त</i><i class="g">तं</i></div><div class="half"><i class="g">श्रे</i><i class="g">यां</i><i class="l">सि</i><i class="g">प</i><i class="g">त्ये</i><i class="l">कृ</i><i class="g">तेः</i></div></div>
+</div>
+<figcaption class="key"><p>Opening verse of Harkare's <i>Prabhāvatīpradyumnam</i>, in Śārdūlavikrīḍita metre.</p><span class="gk">guru, heavy</span><span>laghu, light</span><button class="btn" id="play" type="button">Play the metre</button></figcaption>
 </figure></div>
 
 <main>
@@ -142,7 +160,7 @@ footer .wrap{margin-inline:20px}}
 <h2>Biography</h2>
 <p>Bolli Sathyam is a Sanskrit scholar from Telangana whose work joins classical Indian poetics with translation studies and the digital humanities. He received his Ph.D. in Sanskrit from Osmania University, Hyderabad, in 2026, under the supervision of Dr. S. Ramadevi.</p>
 <p>His doctoral thesis, <i>Prabhāvatīpradyumnam of Gunderao Harkare: A Study</i>, examines Vācaspati Gunderao Harkare's (1887–1979) Sanskrit translation of Piṅgaḷi Sūrana's sixteenth-century Telugu poem <i>Prabhāvatīpradyumnamu</i>. It asks what happens to <i>rasa</i>, <i>alaṅkāra</i>, <i>dhvani</i> and metre when a poem moves between two literary languages that share one theory of poetry. Alongside the thesis he prepared a digital edition of the Sanskrit text with a full critical apparatus.</p>
-<p>He is now taking the online PG Diploma in Sanskrit Computational Linguistics offered by Central Sanskrit University, studying Pāṇinian analysis, natural language processing, Python and machine learning. His aim is to bring <i>śāstric</i> learning and computational methods together in annotated corpora, digital editions and tools for Sanskrit and Telugu.</p>
+<p>He is now taking the online PG Diploma in Sanskrit Computational Linguistics offered by Karnataka Samskrit University, Bengaluru, studying Pāṇinian analysis, natural language processing, Python and machine learning. His aim is to bring <i>śāstric</i> learning and computational methods together in annotated corpora, digital editions and tools for Sanskrit and Telugu.</p>
 <p>He welcomes collaboration on Sanskrit poetics, Telugu–Sanskrit literary relations and Sanskrit language technology, and is open to teaching, research and postdoctoral positions.</p>
 </div>
 <aside>
@@ -165,17 +183,21 @@ footer .wrap{margin-inline:20px}}
 <div class="demos">
 <article class="demo">
 <a class="shot" href="https://drsathyambolli.github.io/harkare-yantra/" tabindex="-1" aria-hidden="true"><img src="img/harkare-yantra.jpg" width="1100" height="580" alt="" loading="lazy"></a>
+<div>
 <h3>Harkare-Yantra <span lang="sa">हर्करे-यन्त्रम्</span></h3>
 <p class="status">Accepted demo, ISCLS 2027</p>
 <p>A digital reconstruction of Gunde Rao Harkare's Sanskrit grammar machine, which taught Pāṇini's <i>Aṣṭādhyāyī</i> with coloured bulbs.</p>
 <p class="acts"><a class="btn" href="https://drsathyambolli.github.io/harkare-yantra/">Open the demo</a><a href="https://drive.google.com/file/d/1mxDyY_IpLdGw2cb5ImN5dmtx2QrKi-Wi/view">Paper (PDF)</a><a href="https://github.com/drsathyambolli/harkare-yantra">Code</a></p>
+</div>
 </article>
 <article class="demo">
 <a class="shot" href="https://drsathyambolli.github.io/pingala-shodhana/" tabindex="-1" aria-hidden="true"><img src="img/pingala-shodhana.jpg" width="1100" height="580" alt="" loading="lazy"></a>
+<div>
 <h3>Piṅgala-Śodhana <span lang="sa">पिङ्गल-शोधनम्</span></h3>
 <p class="status">Accepted demo, ISCLS 2027</p>
 <p>A tool that explains why a Sanskrit verse breaks its metre, tested on Harkare's <i>Prabhāvatī-Pradyumnam</i>.</p>
 <p class="acts"><a class="btn" href="https://drsathyambolli.github.io/pingala-shodhana/">Open the demo</a><a href="https://drive.google.com/file/d/1VYGOTGje_GPpi14okhr-Jbnwp5vj3Ccf/view">Paper (PDF)</a><a href="https://github.com/drsathyambolli/pingala-shodhana">Code</a></p>
+</div>
 </article>
 </div>
 <div class="more">
@@ -212,7 +234,7 @@ footer .wrap{margin-inline:20px}}
 <div>
 <h2>Education</h2>
 <ol class="edu">
-<li><b>PG Diploma, Sanskrit Computational Linguistics</b><small>Central Sanskrit University · online programme · 2026–27, in progress</small></li>
+<li><b>PG Diploma, Sanskrit Computational Linguistics</b><small>Karnataka Samskrit University, Bengaluru · online programme · 2026–27, in progress</small></li>
 <li><b>Ph.D. in Sanskrit</b><small>Osmania University · awarded 2026</small></li>
 <li><b>M.A. in Sanskrit</b><small>Osmania University · 2013 · First Division with Distinction</small></li>
 <li><b>B.A. (Languages), Sanskrit</b><small>Kakatiya University · 2011 · First Division with Distinction</small></li>
@@ -233,5 +255,12 @@ footer .wrap{margin-inline:20px}}
 </div>
 </div></section>
 <footer><div class="wrap">© 2026 Bolli Sathyam</div></footer>
+<script>
+(()=>{const b=document.getElementById('play'),s=[...document.querySelectorAll('#verse i')];let t=0,ac=null;
+const stop=()=>{clearTimeout(t);t=0;s.forEach(e=>e.classList.remove('on'));b.textContent='Play the metre'};
+const tone=(f,d)=>{const o=ac.createOscillator(),g=ac.createGain(),n=ac.currentTime;o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,n);g.gain.linearRampToValueAtTime(.16,n+.015);g.gain.exponentialRampToValueAtTime(.001,n+d);o.connect(g).connect(ac.destination);o.start(n);o.stop(n+d)};
+b.onclick=()=>{if(t){stop();return}try{ac=ac||new AudioContext();ac.resume()}catch(e){}b.textContent='Stop';let i=0;
+const step=()=>{s.forEach(e=>e.classList.remove('on'));if(i>=s.length){stop();return}const e=s[i],g=e.classList.contains('g'),d=g?400:200;e.classList.add('on');if(ac)tone(g?220:294,d/1000*.95);i++;t=setTimeout(step,d+(i%19==0?420:i%19==12?200:0))};step()}})();
+</script>
 </body>
 </html>
