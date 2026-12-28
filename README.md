@@ -1,4 +1,4 @@
-# Dr Sathyam Bolli
+# Bolli Sathyam
 
 Personal academic website: https://drsathyambolli.github.io
 
