@@ -125,6 +125,7 @@ nav b{display:none}nav .wrap{gap:10px;padding-inline:16px;justify-content:space-
 .acts{column-gap:16px}.acts .btn{padding-inline:18px}.about aside{padding:22px 20px 12px}}
 @media(prefers-reduced-motion:reduce){.pada i{transition:none}.pada i.on{transform:none}}
 /* Compact academic layer */
+.key .ctl{display:flex;flex-wrap:wrap;gap:8px}.key .ctl::before{display:none}.key .main{background:var(--gold);color:#1f1500}
 body{font-size:17px;line-height:1.55}
 .wrap{max-width:960px}
 section{padding-block:clamp(32px,4.5vw,48px)}
@@ -200,7 +201,7 @@ nav .wrap{gap:10px}nav a{font-size:clamp(14px,3.9vw,16px)}}
 <div class="pada"><div class="half"><i class="g">ए</i><i class="g">कं</i><i class="g">दे</i><i class="l">ह</i><i class="l">मि</i><i class="g">वा</i><i class="l">श्रि</i><i class="g">तौ</i><i class="l">प्र</i><i class="l">ण</i><i class="l">यि</i><i class="g">नौ</i></div><div class="half"><i class="g">दे</i><i class="g">ह</i><i class="l">द्व</i><i class="g">यै</i><i class="g">की</i><i class="l">कृ</i><i class="g">ते</i></div></div>
 <div class="pada"><div class="half"><i class="g">र्द</i><i class="g">द्या</i><i class="g">ता</i><i class="l">म</i><i class="l">म</i><i class="g">रा</i><i class="l">भि</i><i class="g">धा</i><i class="l">य</i><i class="l">स</i><i class="l">त</i><i class="g">तं</i></div><div class="half"><i class="g">श्रे</i><i class="g">यां</i><i class="l">सि</i><i class="g">प</i><i class="g">त्ये</i><i class="l">कृ</i><i class="g">तेः</i></div></div>
 </div>
-<figcaption class="key"><p>Opening verse of Harkare's <i>Prabhāvatīpradyumnam</i>, in Śārdūlavikrīḍita metre.</p><span class="gk">guru, heavy</span><span>laghu, light</span><button class="btn" id="play" type="button">Play the metre</button></figcaption>
+<figcaption class="key"><p>Opening verse of Harkare's <i>Prabhāvatīpradyumnam</i>, in Śārdūlavikrīḍita metre. Recited by Bolli Sathyam.</p><span class="gk">guru, heavy</span><span>laghu, light</span><span class="ctl"><button class="btn main" id="listen" type="button">Listen to the verse</button><button class="btn" id="play" type="button">Metre only</button></span></figcaption>
 </figure></div>
 
 <main>
@@ -305,11 +306,21 @@ nav .wrap{gap:10px}nav a{font-size:clamp(14px,3.9vw,16px)}}
 </div></section>
 <footer><div class="wrap">© 2026 Bolli Sathyam</div></footer>
 <script>
-(()=>{const b=document.getElementById('play'),s=[...document.querySelectorAll('#verse i')];let t=0,ac=null;
-const stop=()=>{clearTimeout(t);t=0;s.forEach(e=>e.classList.remove('on'));b.textContent='Play the metre'};
+(()=>{const $=i=>document.getElementById(i),L=$('listen'),M=$('play'),s=[...document.querySelectorAll('#verse i')];
+// start time of each syllable in the recitation, one row per pada; the last value is the end
+const T=[[0.3,0.74,1.17,1.46,1.64,1.83,2.12,2.27,2.67,2.87,3.02,3.23,3.45,3.73,4.02,4.27,4.53,4.81,4.96,5.48],[6.32,6.68,7.07,7.35,7.53,7.7,8.02,8.17,8.53,8.72,8.86,9.05,9.47,9.76,10.07,10.22,10.61,10.88,11.06,11.55],[12.49,12.82,13.18,13.45,13.6,13.75,14.08,14.26,14.56,14.68,14.82,15.0,15.33,15.55,15.86,15.99,16.31,16.59,16.76,17.2],[18.13,18.6,19.01,19.32,19.48,19.68,19.99,20.21,20.51,20.67,20.88,21.04,21.38,21.68,21.96,22.12,22.4,22.73,22.87,23.37]];
+const seg=T.flatMap(r=>r.slice(0,-1).map((a,i)=>[a,r[i+1]]));
+let au=null,ac=null,timer=0,raf=0;
+const light=k=>s.forEach((e,i)=>e.classList.toggle('on',i===k));
+const stop=()=>{clearTimeout(timer);cancelAnimationFrame(raf);timer=raf=0;if(au)au.pause();light(-1);L.textContent='Listen to the verse';M.textContent='Metre only'};
+L.onclick=()=>{const on=raf;stop();if(on)return;
+ if(!au){au=new Audio('audio/verse-1-1.mp3?v=2');au.onended=stop;au.onerror=()=>{stop();L.textContent='Sound did not load. Try again';au=null}}
+ au.currentTime=0;L.textContent='Stop';
+ const tick=()=>{const t=au.currentTime;light(seg.findIndex(g=>t>=g[0]&&t<g[1]));raf=requestAnimationFrame(tick)};
+ raf=requestAnimationFrame(()=>{});au.play().then(()=>{if(raf)tick()}).catch(()=>{if(raf){stop()}})};
 const tone=(f,d)=>{const o=ac.createOscillator(),g=ac.createGain(),n=ac.currentTime;o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,n);g.gain.linearRampToValueAtTime(.16,n+.015);g.gain.exponentialRampToValueAtTime(.001,n+d);o.connect(g).connect(ac.destination);o.start(n);o.stop(n+d)};
-b.onclick=()=>{if(t){stop();return}try{ac=ac||new AudioContext();ac.resume()}catch(e){}b.textContent='Stop';let i=0;
-const step=()=>{s.forEach(e=>e.classList.remove('on'));if(i>=s.length){stop();return}const e=s[i],g=e.classList.contains('g'),d=g?400:200;e.classList.add('on');if(ac)tone(g?220:294,d/1000*.95);i++;t=setTimeout(step,d+(i%19==0?420:i%19==12?200:0))};step()}})();
+M.onclick=()=>{const on=timer;stop();if(on)return;try{ac=ac||new AudioContext();ac.resume()}catch(e){}M.textContent='Stop';let i=0;
+ const step=()=>{if(i>=s.length){stop();return}const g=s[i].classList.contains('g'),d=g?400:200;light(i);if(ac)tone(g?220:294,d/1000*.95);i++;timer=setTimeout(step,d+(i%19==0?420:i%19==12?200:0))};step()}})();
 </script>
 </body>
 </html>
